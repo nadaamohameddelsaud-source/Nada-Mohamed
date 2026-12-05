@@ -1,0 +1,6 @@
+{
+  "name": "Kemet Guide",
+  "description": "An integrated luxury Egyptian tourism platform uniting destinations, curated trip packages, custom itinerary planning, and AI-powered recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
